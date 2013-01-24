@@ -31,7 +31,24 @@ A build server, independent of existing host infrastructure, should be used to p
 
 The file structure on the Application Server in each environment should look similar to the structure below.
 
-[[TODO: Folder structure]]
+```sh
+app/
+config/
+db/
+doc/
+lib/
+log/
+public/
+script/
+tmp/
+vendor/
+config.ru
+Gemfile
+Gemfile.lock
+README
+Rakefile
+sync_public_folder.sh*
+```
  
 The public folder contains all of the html and html support static files, which should be pushed to the front facing web server/CDN.
 
