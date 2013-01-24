@@ -79,35 +79,37 @@ Instruct JRuby to download all necessary gems for the application:
 
 Once this task has completed, proceed to copy the \config\database.yml.example file located in the Admin path to \config\database.yml and modify:
 
-> development:
->  adapter: jdbcmysql   						(for the jdbc adapter)
->  encoding: utf8
->  reconnect: false
->  database: comment_tool_app_development
->  pool: 5
->  username: example_username					(credentials for user
->  password: example_password					created in MySQL setup)
->  # socket: /opt/local/var/run/mysql5/mysqld.sock	(comment out)
->  host: hostname					        (host if not local, "localhost" not valid)
->  port: ####						(if not the MySQL default of 3306)
+```yml
+development:
+  adapter: jdbcmysql   						(for the jdbc adapter)
+  encoding: utf8
+  reconnect: false
+  database: comment_tool_app_development
+  pool: 5
+  username: example_username					(credentials for user
+  password: example_password					created in MySQL setup)
+  # socket: /opt/local/var/run/mysql5/mysqld.sock		(comment out)
+  host: hostname					        (host if not local, "localhost" not valid)
+  port: ####							(if not the MySQL default of 3306)
+```
 
 Repeat the process for \config\mailer_settings.yml.example:
 
->development:
->  raise_delivery_errors: true
->  default_url_options: { host: 'ctacorp.com' }		(replace for your org)
->  delivery_method: :file
->  file_settings: { location: "tmp/mails/development" }
+```yml
+development:
+  raise_delivery_errors: true
+  default_url_options: { host: 'ctacorp.com' }			(replace for your org)
+  delivery_method: :file
+  file_settings: { location: "tmp/mails/development" }
+```
 
 In this case, the application will spool delivered emails as text files to the Admin path \tmp directory for testing purposes.  More configuration options are available in the official ActionMailer documentation.
 
 Also take a moment to review the \db\seeds.rb in the Admin path; at the end of the file, the system administrator account credentials are defined.
 
-After configuration, create the development database by running the following commands in sequence:
+After configuration, create the development database by running the following command:
 
-`jruby -S rake db:create`
-`jruby -S rake db:migrate`
-`jruby -S rake db:seed`
+`jruby -S rake db:create db:migrate db:seed`
 
 ### Public Site Configuration
 
@@ -115,8 +117,10 @@ Copy the \config\database.yml file from the Admin path into the \config director
 
 In the Public path, copy \config\app_config.yml.example to \config\app_config.yml and verify:
 
-> development:
->   host: localhost:3000
+```yml
+development:
+  host: localhost:3000
+```
 
 This configuration controls the JavaScript widget functionality of the Public site and should not need to be modified for development purposes if these instructions are followed as written.
 
@@ -126,15 +130,17 @@ This configuration controls the JavaScript widget functionality of the Public si
 
 To run the App website in development mode, you will need three Command Prompt windows open to the Admin path.  Run each of the following commands in one of the Command Prompt windows:
 
-`jruby -S rails s webrick -p 3001`		(runs the Admin site on port :3001)
+`jruby -S rails s webrick -p 3001`			(runs the Admin site on port :3001)
+
 `jruby -S rake jobs:work`				(starts the delayed jobs worker)
-`jruby -S rake nightly_rules:process`		(processes nightly rules)
+
+`jruby -S rake nightly_rules:process`			(processes nightly rules)
 
 You may now navigate a local web browser to http://127.0.0.1:3001 to visit the Admin site.
 Starting the Public Survey Site
 You will need one Command Prompt open to the Public path.  Run this command to start the Public site:
 
-`jruby -S rails s webrick -p 3000`		(runs the Public site on port :3000)
+`jruby -S rails s webrick -p 3000`			(runs the Public site on port :3000)
 
 You may now navigate a local web browser to http://127.0.0.1:3000 to visit the Public surveys site. 
 
