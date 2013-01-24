@@ -31,31 +31,31 @@
 ## Common Components
 
 ### MySQL Database
-MySQL 5.1 or later should be available for both development and production environments.
+[MySQL](http://www.mysql.com/ "MySQL") 5.1 or later should be available for both development and production environments.
 
 A custom application user with read/write and create table permissions should be configured.
 
 ### JDBC Driver for MySQL
-The MySQL Connector/J should be downloaded in both development and production environments and added to the System %CLASSPATH%.
+The [MySQL Connector/J](http://www.mysql.com/downloads/connector/j/ "MySQL Connector/J") should be downloaded in both development and production environments and added to the System %CLASSPATH%.
 
 ## Development/Build Environment
 
 ### JDK
 
-The Java SE Development Kit 7 is used to build several of the gem dependencies. %JAVA_HOME% should be set to the JDK path in both User and System environment variables.
+The [Java SE Development Kit 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html "Java SE Development Kit 7") is used to build several of the gem dependencies. %JAVA_HOME% should be set to the JDK path in both User and System environment variables.
 
 ### JRuby
-JRuby 1.7.1 or greater is used to directly start the development web server, run database script commands, execute worker tasks, and generate the production WAR file.  It can also be used for debugging issues (through pry) if necessary.
+[JRuby](http://www.jruby.org/download "JRuby") 1.7.1 or greater is used to directly start the development web server, run database script commands, execute worker tasks, and generate the production WAR file.  It can also be used for debugging issues (through pry) if necessary.
 
 The JRuby \bin directory should be included in the user %PATH% environment variable to allow commands to be run.
 
 ## Production Environment
 
 ### JRE
-The Java SE Runtime Environment 7 is necessary for the application server.
+The [Java SE Runtime Environment 7](http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html "Java SE Runtime Environment") is necessary for the application server.
 
 ### Web Application Server
-Any Java Servlet container should be suitable; for this install guide, Apache Tomcat 7 was used.  Two separate instances were installed (on ports :8080 and :8081) to house each application on ROOT.
+Any Java Servlet container should be suitable; for this install guide, [Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi "Apache Tomcat 7") was used.  Two separate instances were installed (on ports :8080 and :8081) to house each application on ROOT.
 
 # Development/Build Setup
 
@@ -103,7 +103,7 @@ development:
   file_settings: { location: "tmp/mails/development" }
 ```
 
-In this case, the application will spool delivered emails as text files to the Admin path \tmp directory for testing purposes.  More configuration options are available in the official ActionMailer documentation.
+In this case, the application will spool delivered emails as text files to the Admin path \tmp directory for testing purposes.  More configuration options are available in the [official ActionMailer documentation](http://api.rubyonrails.org/classes/ActionMailer/Base.html#label-Configuration+options "ActionMailer::Base").
 
 Also take a moment to review the \db\seeds.rb in the Admin path; at the end of the file, the system administrator account credentials are defined.
 
@@ -148,7 +148,7 @@ You may now navigate a local web browser to http://127.0.0.1:3000 to visit the P
 
 ### Setup
 
-The gem dependencies utilized by the VOC tool include the Warbler gem.  This gem will package all necessary files and scripts into a WAR to be deployed in a Java Servlet container.
+The gem dependencies utilized by the VOC tool include the [Warbler](https://github.com/jruby/warbler "Warbler") gem.  This gem will package all necessary files and scripts into a WAR to be deployed in a Java Servlet container.
 
 Prior to building the WARs for production use, the configuration files must be revisited.
 
