@@ -180,3 +180,33 @@ A Windows batch script has been provided within the unpacked Admin WAR path in t
 ## Starting the Nightly Rules Processor
 
 A Windows batch script has been provided within the unpacked Admin WAR path in the WEB-INF directory.  Run war_nightly_process.bat to start a single instance of the nightly rule processor task.  (Can be running multiple times concurrently.)
+
+# Recommended Testing
+
+For the main portion of the functionality:
+
+* Log into the admin application using the sysadmin credentials.
+* Manage sites -> create a new site
+* Create a survey, specifying the site just created
+* Add a couple of questions
+* Publish the survey
+* Hit the public url, newly-published survey should appear
+* Click it, take the survey, submit
+* In the admin application, go Home
+* Click the name of the survey to reach View Responses
+* The posted response should show up here no more than 30 seconds later (refresh)
+
+For the nightly process:
+
+* Log into the admin application
+* Go to View Responses for the survey you've set up
+* Select Manage Rules
+* Create a new rule
+* Set the Type to Email notification
+* Make sure the Nightly checkbox is selected
+* Choose criteria; pick something you can easily do by answering your survey again
+* Fill in appropriate Email details
+* Save the rule
+* Visit the public url and take the survey, fulfill the criteria
+* By default the nightly process run time is 2AM; wait or manipulate the clock to cross this threshold
+* You should receive an email (otherwise nightly process or mailer config need revisiting)
