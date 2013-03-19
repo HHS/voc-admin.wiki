@@ -72,10 +72,9 @@ In the VOC/config directory the files database.yml, unicorn.rb, and app_config.y
 1. database.yml – Change the User/Database connection information.
 2. unicorn.rb – Set working directory, pid directory, and error log path.
 3. app_config.yml – Set the url to target of the ajax calls for each distinct environment dev/staging/production.
+4. mailer_settings.yml - Set options for email delivery.
 
 Configure the Web servers. VOC consists of two distinct applications, each of which should have its own virtual host section. These virtual host sections will segment these applications away from existing and future Ruby applications running on the same server. Do not include any reference to Phusion Passenger in the virtual host section. Passenger applications can co-exist with VOC in the isolation of their own virtual host environments.
-
-[[TODO: Sample Virtual Host file settings]]
 
 Run the initialization rake tasks in a single command line:
 
