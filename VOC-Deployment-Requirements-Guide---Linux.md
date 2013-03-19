@@ -87,17 +87,3 @@ Run the rake task to start the unicorn processes in a single command line:
 `rake unicorn:start`
 
 The number of workers will be determined by the configuration in VPC/config/unicorn.rb.
-
-# Further Reading:
-
-The VOC User Guide will feature topics such as:
-*   VOC User Account creation
-*   Survey Creation
-*   Survey Maintenance/Versioning
-*   Survey Publishing
-*   Web Site Integration
-*   Survey Response Classification Rule Creation
-*   Display Field Creation
-*   Searching and Filtering Response Aggregation Views
-*   Customizing Response Aggregation Views
-*   Exporting Result Sets
