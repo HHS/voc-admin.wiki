@@ -1,5 +1,7 @@
 Welcome to the voc-admin wiki!
 
+[VOC Production Architecture Diagram](https://github.com/HHS/voc-admin/raw/master/doc/voc_production_architecture.pdf)
+
 [VOC Deployment Requirements Guide (Linux)](https://github.com/HHS/voc-admin/wiki/VOC-Deployment-Requirements-Guide---Linux)
 
 [VOC User Manual (PDF)](https://github.com/HHS/voc-admin/raw/master/doc/VOC%20User%20Manual.pdf)
