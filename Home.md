@@ -8,6 +8,8 @@ Welcome to the voc-admin wiki!
 
 [VOC Functional Requirements (PDF)](https://github.com/HHS/voc-admin/raw/master/doc/VOC%20Functional%20Requirements.pdf)
 
+[VOC Survey Widgets](https://github.com/HHS/voc-admin/wiki/VOC-Survey-Widgets)
+
 VOC on JRuby (Windows):
 * [Install Guide](https://github.com/HHS/voc-admin/wiki/JRuby-Windows-Install-Guide)
 * [Build/Test Installation Checklist](https://github.com/HHS/voc-admin/wiki/JRuby-Windows-Build-Test-Installation-Checklist)
