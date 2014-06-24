@@ -46,10 +46,26 @@ documentation can be found at [http://redis.io/](http://redis.io/)
 
 Redis installation directions [http://redis.io/topics/quickstart](http://redis.io/topics/quickstart).
 
+1. `wget http://download.redis.io/releases/redis-2.8.5.tar.gz`
+  other versions available here, (http://redis.io/download)
+2. `tar xzf redis-2.8.5.tar.gz`
+3. `cd redis-2.8.5.tar.gz`
+4. `make`
+5. run with `src/redis-server`
+
+For configuration details, see [http://redis.io/topics/config](http://redis.io/topics/config)
+
+
 # Build Requirements
 
 ## Build Server
 A build server, independent of existing host infrastructure, should be used to pull updates of the deployed code from the source controlled code repository.  The code repository will initially be the HHS Open Source VOC Github, uri to be launched mid-December by HHS. The server will need internet access only to Github, as all dependent gems and gemsets, will be included at their appropriate version levels within the repository.  Since there is no compilation process for Ruby, the resulting code pulled from the Github is ready for deployment. This code may then be compressed and transferred to the development/staging/production environment so that those environments may be kept secure from outside connections.
+
+Private Githubs:
+
+[https://github.com/HHS/voc-public.git](https://github.com/HHS/voc-public.git)
+[https://github.com/HHS/voc-admin.git](https://github.com/HHS/voc-admin.git)
+
 
 The file structure on the Application Server in each environment should look similar to the structure below.
 
@@ -116,3 +132,7 @@ Run the rake task to start the unicorn processes in a single command line:
 `rake unicorn:start`
 
 The number of workers will be determined by the configuration in VPC/config/unicorn.rb.
+
+# Further Reading
+
+The VOC User Guide will tell them how to create a survey.  All surveys will have a survey ID associated with them.
