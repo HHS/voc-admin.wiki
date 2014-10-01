@@ -5,7 +5,7 @@ VOC Production Architecture Diagram [(PDF)](https://github.com/HHS/voc-admin/raw
 
 [VOC Deployment Requirements Guide](VOC-Deployment-Requirements-Guide-2.0)
 
-VOC User Manual [(PDF)](https://github.com/HHS/voc-admin/raw/master/doc/VOC%20User%20Manual.pdf)
+VOC User Manual [(PDF)](https://github.com/HHS/voc-admin/raw/master/doc/VOC%20User%20Manual%v2.pdf)
 
 VOC Functional Requirements [(PDF)](https://github.com/HHS/voc-admin/raw/master/doc/VOC%20Functional%20Requirements.pdf)
 
