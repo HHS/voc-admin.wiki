@@ -17,7 +17,7 @@ VOC Functional Requirements [(PDF)](https://github.com/HHS/voc-admin/raw/master/
 
 [VOC Deployment Requirements Guide (Linux)](https://github.com/HHS/voc-admin/wiki/VOC-Deployment-Requirements-Guide---Linux)
 
-[VOC User Manual (PDF)](https://github.com/HHS/voc-admin/tree/v1.0.0/doc/VOC%20User%20Manual.pdf)
+[VOC User Manual (PDF)](https://github.com/HHS/voc-admin/raw/master/doc/VOC%20User%20Manual.pdf)
 
 [VOC Functional Requirements (PDF)](https://github.com/HHS/voc-admin/tree/v1.0.0/doc/VOC%20Functional%20Requirements.pdf)
 
