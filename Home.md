@@ -1,5 +1,8 @@
 Welcome to the voc-admin wiki!
 
+## Version 3.0 Documentation
+[VOC User Guide (PDF)](https://github.com/HHS/voc-admin/raw/master/doc/VOC_User_Guide_2016_08_17.pdf)
+
 ## Version 2.0 Documentation
 VOC Production Architecture Diagram [(PDF)](https://github.com/HHS/voc-admin/raw/master/doc/voc_production_architecture.pdf)
 
